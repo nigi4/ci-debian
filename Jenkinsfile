@@ -1,5 +1,5 @@
 def CRON="H H * H *"
-def extraDepends="base-files"
+def extraDepends="autoconf-archive"
 
 dockerfileTail = script {
     def matcher = JOB_NAME.toLowerCase() =~ /\/rva(\d{2})\//
